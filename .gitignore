@@ -1,3 +1,10 @@
 venv/
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+data/raw/
+models/*.joblib
+models/metrics.json
+.streamlit/secrets.toml
+.DS_Store

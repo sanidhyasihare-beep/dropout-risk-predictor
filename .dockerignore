@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.git/
+.pytest_cache/
+.streamlit/secrets.toml
+data/raw/
